@@ -1,15 +1,13 @@
 
-## API Documentation
-
 #### Install
 
 Used to create a clientID and uninstallKey when the user installs the extension
 
 ***Requires authorisation***
 
-```http
+`
   GET /api/install
-```
+`
 
 Response:
 ```json
@@ -25,9 +23,9 @@ Handles data being removed when the extension is uninstalled
 
 ***Requires authorisation***
 
-```http
+`
   GET /api/uninstall
-```
+`
 
 Response:
 ```json
@@ -40,9 +38,9 @@ Response:
 
 Get the global stats for the extension
 
-```http
+`
   GET /api/stats
-```
+`
 Response:
 ```json
 {
@@ -75,9 +73,9 @@ Update the stats store
 
 ***Requires authorisation***
 
-```http
+`
   POST /api/updateStats
-```
+`
 
 | Body | Type     | Description                       |
 | :-------- | :------- | :-------------------------------- |
@@ -120,9 +118,9 @@ Response:
 
 Gets the information about the user from a given client ID. Used to verify the existence of a user primarily. Returns the timestamp of the user's install and the number of their install. E.g. the 505th install will get the install no 505
 
-```http
+`
   GET /api/me
-```
+`
 
 Request body example:
 ```json
